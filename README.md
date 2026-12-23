@@ -1,5 +1,10 @@
-# HOMEKART blue shopping interface
+# HOMEKART
 
-Mobile-first marketplace storefront inspired by the supplied layout reference. Includes blue header, delivery row, search, promotional banner, recently viewed cards, suggested product grid, and floating bottom navigation. Category shortcuts are intentionally omitted from the header.
+Static storefront connected to Supabase for:
+- Email/password account creation and sign-in
+- Public approved/active product catalogue
+- Account-backed cart add/remove
 
-This is a front-end demo. Authentication, real product data, checkout, payments, seller tools, and order fulfilment require backend integration.
+Not yet enabled: seller dashboard, admin dashboard, order placement, payment processing, delivery, digital-file fulfillment. Do not advertise these as working until integrated and tested.
+
+Deploy the contents of this folder to the existing Render static site.
