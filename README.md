@@ -1,10 +1,5 @@
-# HOMEKART
+# HOMEKART blue shopping interface
 
-Mobile-friendly shopping marketplace front-end preview.
+Mobile-first marketplace storefront inspired by the supplied layout reference. Includes blue header, delivery row, search, promotional banner, recently viewed cards, suggested product grid, and floating bottom navigation. Category shortcuts are intentionally omitted from the header.
 
-## Deploy on Render
-- Service type: Static Site
-- Build command: leave empty
-- Publish directory: `.`
-
-The current catalogue uses demo products. Real checkout, payment processing, seller onboarding and order fulfilment are not enabled in this preview.
+This is a front-end demo. Authentication, real product data, checkout, payments, seller tools, and order fulfilment require backend integration.
